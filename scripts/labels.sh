@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-for l in bug documentation duplicate enhancement "help wanted" invalid question wontfix; do
+for l in bug documentation duplicate enhancement "help wanted" invalid question wontfix accessibility; do
   gh label delete "$l" --yes
 done
 gh label create "type: bug" -c d73a4a -d "Something is wrong" -f
